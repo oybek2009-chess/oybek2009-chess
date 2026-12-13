@@ -1,8 +1,8 @@
 <div align="center">
 
-# Salom, men Oybek 👋
+# Salom, men Oybek 2009 👋
 
-**O'zbek tilida ta'lim va o'yin veb-ilovalari yarataman**
+**Oybek 2009 (oybek2009-chess) — o'zbek tilida ta'lim va o'yin veb-ilovalari yarataman**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -29,3 +29,5 @@ O'zbek tilidagi bepul, tez va har qanday qurilmada ishlaydigan ta'lim saytlari y
 ### 📫 Bog'lanish
 
 [![Telegram](https://img.shields.io/badge/Telegram-@x3__stone-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/x3_stone)
+
+<sub>Oybek 2009 · oybek2009 · oybek2009-chess</sub>
