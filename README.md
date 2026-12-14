@@ -17,6 +17,7 @@ Hammasi bepul, brauzerda ishlaydi va har qanday qurilmada ochiladi.
 | | Loyiha | Nima haqida | |
 |:-:|---|---|:-:|
 | ♟️ | **[Shaxmat Akademiyasi](https://github.com/oybek2009-chess/shaxmat)** | O'zbek tilidagi shaxmat ilovasi: o'ynash va o'rganish | [**O'ynash →**](https://oybek2009-chess.github.io/shaxmat/) |
+| 🎨 | **[Komiks AI](https://github.com/oybek2009-chess/komiks-ai)** | Komiksni bir tugma bilan yaratadigan AI ilova: ssenariy, personajlar, sahnalar va PNG/PDF eksport | [**Ochish →**](https://oybek2009-chess.github.io/komiks-ai/) |
 | 🎮 | **[100 ta o'yin](https://github.com/oybek2009-chess/100-oyin)** | Brauzerda o'ynaladigan 100 ta har xil o'yin | [**O'ynash →**](https://oybek2009-chess.github.io/100-oyin/) |
 | 🎬 | **[Aktyorni top!](https://github.com/oybek2009-chess/aktyorni-top)** | Rasmga qarab aktyorni topish viktorinasi: Hollywood, o'zbek va xalqaro | [**O'ynash →**](https://oybek2009-chess.github.io/aktyorni-top/) |
 | 📚 | **[Alloma](https://github.com/oybek2009-chess/alloma)** | O'zbek allomalari, ismlar ma'nosi va xalq maqollari: 114 alloma, 62 ism, 60 maqol. Offline ishlaydi | [**Ochish →**](https://oybek2009-chess.github.io/alloma/) |
