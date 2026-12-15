@@ -17,10 +17,11 @@ Hammasi bepul, brauzerda ishlaydi va har qanday qurilmada ochiladi.
 | | Loyiha | Nima haqida | |
 |:-:|---|---|:-:|
 | ♟️ | **[Shaxmat Akademiyasi](https://github.com/oybek2009-chess/shaxmat)** | O'zbek tilidagi shaxmat ilovasi: o'ynash va o'rganish | [**O'ynash →**](https://oybek2009-chess.github.io/shaxmat/) |
+| 📖 | **[Kitob ustaxonasi](https://github.com/oybek2009-chess/kitob-ustaxonasi)** | AI yordamida badiiy kitob yaratish: 30 janr, muqova va illyustratsiyalar, ochiq kutubxona | [**Ochish →**](https://oybek2009-chess.github.io/kitob-ustaxonasi/) |
 | 🎨 | **[Komiks AI](https://github.com/oybek2009-chess/komiks-ai)** | Komiksni bir tugma bilan yaratadigan AI ilova: ssenariy, personajlar, sahnalar va PNG/PDF eksport | [**Ochish →**](https://oybek2009-chess.github.io/komiks-ai/) |
 | 🎮 | **[100 ta o'yin](https://github.com/oybek2009-chess/100-oyin)** | Brauzerda o'ynaladigan 100 ta har xil o'yin | [**O'ynash →**](https://oybek2009-chess.github.io/100-oyin/) |
 | 🎬 | **[Aktyorni top!](https://github.com/oybek2009-chess/aktyorni-top)** | Rasmga qarab aktyorni topish viktorinasi: Hollywood, o'zbek va xalqaro | [**O'ynash →**](https://oybek2009-chess.github.io/aktyorni-top/) |
-| 📚 | **[Alloma](https://github.com/oybek2009-chess/alloma)** | O'zbek allomalari, ismlar ma'nosi va xalq maqollari: 114 alloma, 62 ism, 60 maqol. Offline ishlaydi | [**Ochish →**](https://oybek2009-chess.github.io/alloma/) |
+| 📚 | **[Alloma](https://github.com/oybek2009-chess/alloma)** | O'zbek allomalari, ismlar ma'nosi va xalq maqollari: 114 alloma, 62 ism, 60 maqol, laqablar va reyting. Offline ishlaydi | [**Ochish →**](https://oybek2009-chess.github.io/alloma/) |
 | ⌨️ | **[Tezyoz](https://github.com/oybek2009-chess/tezyoz)** | O'zbek va ingliz tillarida yozish tezligi testi | [**Ochish →**](https://oybek2009-chess.github.io/tezyoz/) |
 | ✅ | **[Kunimiz](https://github.com/oybek2009-chess/kunimiz-app)** | Vazifalar, odatlar va qaydlar. Ma'lumotlar faqat qurilmangizda saqlanadi | [**Ochish →**](https://oybek2009-chess.github.io/kunimiz-app/) |
 | 🧰 | **[Foydali ilovalar](https://github.com/oybek2009-chess/foydali-ilovalar)** | O'zbek tilidagi 12 ta foydali brauzer ilovasi | [**Ochish →**](https://oybek2009-chess.github.io/foydali-ilovalar/) |
