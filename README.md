@@ -18,6 +18,7 @@ Hammasi bepul, brauzerda ishlaydi va har qanday qurilmada ochiladi.
 |:-:|---|---|:-:|
 | ♟️ | **[Shaxmat Akademiyasi](https://github.com/oybek2009-chess/shaxmat)** | O'zbek tilidagi shaxmat ilovasi: o'ynash va o'rganish | [**O'ynash →**](https://oybek2009-chess.github.io/shaxmat/) |
 | 📖 | **[Kitob ustaxonasi](https://github.com/oybek2009-chess/kitob-ustaxonasi)** | AI yordamida badiiy kitob yaratish: 30 janr, muqova va illyustratsiyalar, ochiq kutubxona | [**Ochish →**](https://oybek2009-chess.github.io/kitob-ustaxonasi/) |
+| 🌸 | **[Kayfiyat](https://github.com/oybek2009-chess/kayfiyat)** | 19 ta estetik uslub, jonli SVG manzaralar, Liquid Glass o'yingohi va fon rasmlari | [**Ochish →**](https://oybek2009-chess.github.io/kayfiyat/) |
 | 🎨 | **[Komiks AI](https://github.com/oybek2009-chess/komiks-ai)** | Komiksni bir tugma bilan yaratadigan AI ilova: ssenariy, personajlar, sahnalar va PNG/PDF eksport | [**Ochish →**](https://oybek2009-chess.github.io/komiks-ai/) |
 | 🎮 | **[100 ta o'yin](https://github.com/oybek2009-chess/100-oyin)** | Brauzerda o'ynaladigan 100 ta har xil o'yin | [**O'ynash →**](https://oybek2009-chess.github.io/100-oyin/) |
 | 🎬 | **[Aktyorni top!](https://github.com/oybek2009-chess/aktyorni-top)** | Rasmga qarab aktyorni topish viktorinasi: Hollywood, o'zbek va xalqaro | [**O'ynash →**](https://oybek2009-chess.github.io/aktyorni-top/) |
