@@ -16,7 +16,7 @@ Hammasi bepul, brauzerda ishlaydi va har qanday qurilmada ochiladi.
 
 | | Loyiha | Nima haqida | |
 |:-:|---|---|:-:|
-| ♛ | **[ROAD TO GRANDMASTER](https://github.com/oybek2009-chess/oybek2009-chess.github.io/tree/main/road-to-grandmaster)** | Shaxmat mashg'ulotlari, taktika, debyutlar, bot va premium doska (rus tilida) | [**O'ynash →**](https://oybek2009-chess.github.io/road-to-grandmaster/) |
+| ♛ | **[ROAD TO GRANDMASTER](https://github.com/oybek2009-chess/road-to-grandmaster)** | Shaxmat mashg'ulotlari, taktika, debyutlar, bot va premium doska (rus tilida) | [**O'ynash →**](https://oybek2009-chess.github.io/road-to-grandmaster/) |
 | ♟️ | **[Shaxmat Akademiyasi](https://github.com/oybek2009-chess/shaxmat)** | O'zbek tilidagi shaxmat ilovasi: o'ynash va o'rganish | [**O'ynash →**](https://oybek2009-chess.github.io/shaxmat/) |
 | 📖 | **[Kitob ustaxonasi](https://github.com/oybek2009-chess/kitob-ustaxonasi)** | AI yordamida badiiy kitob yaratish: 30 janr, muqova va illyustratsiyalar, ochiq kutubxona | [**Ochish →**](https://oybek2009-chess.github.io/kitob-ustaxonasi/) |
 | 🌸 | **[Kayfiyat](https://github.com/oybek2009-chess/kayfiyat)** | 19 ta estetik uslub, jonli SVG manzaralar, Liquid Glass o'yingohi va fon rasmlari | [**Ochish →**](https://oybek2009-chess.github.io/kayfiyat/) |
